@@ -9,7 +9,11 @@ echo "$SSH_USER:$SSH_PASSWORD" | chpasswd
 ssh-keygen -A
 mkdir -p /run/sshd
 
-cat > /etc/ssh/banner.txt <<'MSG' 𝐆𝐁𝐋-𝐍𝐄𝐓 243
+cat > /etc/ssh/banner.txt <<'MSG'
+<h2><font color="#00FF00"> 𝐆𝐁𝐋-𝐍𝐄𝐓 243 </font></h2>
+<p><b>Connexion réussie ✅</b></p>
+<p><i>Bonne navigation !</i></p>
+<font color="#FFA500">Serveur : GCP</font><br>
 MSG
 
 cat > /etc/ssh/sshd_config.d/app.conf <<CONF
